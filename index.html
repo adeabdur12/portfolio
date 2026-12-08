@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nama Anda — JavaScript Developer</title>
+  <meta name="description" content="Portofolio JavaScript Developer. Web app, AI integration, dan otomasi.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="#home" class="logo"><NY /></a>
+    <nav>
+      <a href="#skills">Skill</a>
+      <a href="#projects">Proyek</a>
+      <a href="#services">Layanan</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+    <button id="theme-toggle" aria-label="Ganti tema">☾</button>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <p class="hero-greeting">Halo, saya</p>
+      <h1>Nama Anda.</h1>
+      <h2 class="hero-role">JavaScript Developer</h2>
+      <p class="hero-desc">
+        Saya membangun web app, chatbot AI, dan otomasi bisnis dengan
+        JavaScript/TypeScript. Fokus: hasil nyata untuk klien, bukan sekadar kode.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">Hubungi Saya</a>
+        <a href="#projects" class="btn btn-ghost">Lihat Proyek</a>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h3 class="section-title">01. Skill</h3>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h4>Frontend</h4>
+          <p>React, Next.js, HTML, CSS, Tailwind</p>
+        </div>
+        <div class="skill-card">
+          <h4>Backend</h4>
+          <p>Node.js, Express, REST API, PostgreSQL</p>
+        </div>
+        <div class="skill-card">
+          <h4>AI & Otomasi</h4>
+          <p>OpenAI API, chatbot, webhook, n8n</p>
+        </div>
+        <div class="skill-card">
+          <h4>Tools</h4>
+          <p>Git, Vercel, Docker, Linux</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h3 class="section-title">02. Proyek</h3>
+      <div class="projects-list">
+        <article class="project">
+          <div class="project-head">
+            <h4>Chatbot FAQ AI</h4>
+            <div class="project-links">
+              <a href="#" aria-label="Live demo">↗ Demo</a>
+              <a href="#" aria-label="Kode sumber">⌘ Kode</a>
+            </div>
+          </div>
+          <p>
+            Chatbot berbasis LLM yang menjawab pertanyaan pelanggan 24/7,
+            terintegrasi ke website dan WhatsApp. Dibangun dengan Next.js + OpenAI API.
+          </p>
+          <ul class="tags">
+            <li>Next.js</li><li>OpenAI</li><li>Vercel</li>
+          </ul>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h4>Dashboard UMKM</h4>
+            <div class="project-links">
+              <a href="#" aria-label="Live demo">↗ Demo</a>
+              <a href="#" aria-label="Kode sumber">⌘ Kode</a>
+            </div>
+          </div>
+          <p>
+            Dashboard penjualan dengan grafik realtime, manajemen produk,
+            dan ekspor laporan. Mengurangi waktu rekap manual dari jam ke menit.
+          </p>
+          <ul class="tags">
+            <li>React</li><li>Node.js</li><li>PostgreSQL</li>
+          </ul>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h4>Otomasi Konten</h4>
+            <div class="project-links">
+              <a href="#" aria-label="Live demo">↗ Demo</a>
+              <a href="#" aria-label="Kode sumber">⌘ Kode</a>
+            </div>
+          </div>
+          <p>
+            Bot yang menjadwalkan dan memposting konten lintas platform otomatis,
+            plus laporan performa mingguan via email.
+          </p>
+          <ul class="tags">
+            <li>Node.js</li><li>Telegram Bot</li><li>Cron</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <h3 class="section-title">03. Layanan</h3>
+      <div class="services-grid">
+        <div class="service">
+          <span class="service-price">mulai $30/jam</span>
+          <h4>Chatbot & AI Integration</h4>
+          <p>Chatbot custom, integrasi LLM, dan asisten AI untuk bisnis Anda.</p>
+        </div>
+        <div class="service">
+          <span class="service-price">mulai $250</span>
+          <h4>Web App Development</h4>
+          <p>Landing page, dashboard, dan aplikasi web full-stack siap pakai.</p>
+        </div>
+        <div class="service">
+          <span class="service-price">mulai $150</span>
+          <h4>Otomasi & Integrasi API</h4>
+          <p>Hubungkan tools Anda, hilangkan kerja repetitif manual.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h3 class="section-title">04. Kontak</h3>
+      <p class="contact-lead">Punya proyek? Mari diskusikan.</p>
+      <div class="contact-links">
+        <a href="mailto:email@anda.com" class="btn btn-primary">email@anda.com</a>
+        <a href="https://github.com/" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Nama Anda. Dibuat dengan JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
